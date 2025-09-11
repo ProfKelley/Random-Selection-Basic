@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equivalent Text: Representativeness, Random Selection &amp; Sample Size</title>
+<style>
+:root{
+  --ink:#111; --bg:#fff; --muted:#333; --border:#888; --accent:#0645ad; --zebra:#f7f7f7; --prose-max: 75ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.5;color:var(--ink);background:var(--bg)}
+a{color:var(--accent)}
+a:focus,[tabindex]:focus{outline:3px solid #ffa500;outline-offset:2px}
+header, nav.toc, main, footer{
+  max-width:1200px;margin:0 auto;padding-block:1rem;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+.skip-link{position:absolute;left:-1000em;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{position:static;width:auto;height:auto;display:inline-block;background:#fffae6;padding:.5rem 1rem;border:1px solid var(--border)}
+h1{margin-top:2rem;border-bottom:2px solid var(--border);padding-bottom:.25rem}
+h2{margin-top:1.25rem}
+main p, main ul, main ol, .note{max-width:var(--prose-max);margin-inline:0 auto}
+.toc ul{list-style:disc;padding-left:1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:.25rem .75rem}
+table.data{border-collapse:collapse;width:100%;margin:1rem 0}
+table.data caption{caption-side:top;text-align:left;font-weight:600;margin-bottom:.25rem}
+table.data thead th{background:#eee;border:1px solid var(--border);padding:.4rem .5rem;text-align:left}
+table.data td{border:1px solid var(--border);padding:.4rem .5rem}
+table.data tbody tr:nth-child(even){background:var(--zebra)}
+footer{margin:3rem auto 2rem auto;border-top:1px solid var(--border);padding-top:1rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+  <h1 id="top">Equivalent Text: Representativeness, Random Selection &amp; Sample Size</h1>
+  <p>This static document mirrors the app&rsquo;s behavior (same population and sampling logic) and presents accessible summaries of samples and cumulative results.</p>
+</header>
+
+<section aria-labelledby="intro-h1">
+  <h1 id="intro-h1">Introduction</h1>
+  <p><strong>Purpose.</strong> This document is an accessible, text-first companion to the app <em>Is the Sample Representative: Random Selection and Sample Size</em>. It mirrors the app&rsquo;s logic without graphics so learners using screen readers or preferring text can explore random selection, representativeness, and how sample size affects results.</p>
+  <p><strong>What you will see for each size.</strong></p>
+  <ol>
+    <li><strong>A Sampling of Ten Samples</strong> — Ten independent samples of size n, reporting <em>only</em> the sample mean (x̄) for each sample.</li>
+    <li><strong>The Central Limit Theorem in Action</strong> — Cumulative results showing the <em>Number of Samples</em> and the <em>Mean of Means</em> at checkpoints (1–10 every 1; 20–100 every 10; 200–1000 every 100).</li>
+  </ol>
+  <p>All values are formatted to three decimal places; integer counts use thousands separators.</p>
+</section>
+
+<nav aria-label="Table of contents" class="toc"><ul>
+<li><a href="#size-5-h2">Size 5</a></li>
+<li><a href="#size-25-h2">Size 25</a></li>
+<li><a href="#size-100-h2">Size 100</a></li>
+<li><a href="#size-1000-h2">Size 1000</a></li>
+</ul></nav>
+<main id="main" tabindex="-1">
+
+<section class="size" aria-labelledby="size-5-h2">
+<h2 id="size-5-h2">Size 5</h2>
+<table class="data">
+<caption>A Sampling of Ten Samples</caption>
+<thead>
+<tr><th scope="col">Mean</th></tr>
+</thead>
+<tbody>
+<tr><td>24.400</td></tr>
+<tr><td>21.000</td></tr>
+<tr><td>25.200</td></tr>
+<tr><td>24.600</td></tr>
+<tr><td>26.200</td></tr>
+<tr><td>23.000</td></tr>
+<tr><td>19.800</td></tr>
+<tr><td>27.800</td></tr>
+<tr><td>23.600</td></tr>
+<tr><td>21.800</td></tr>
+</tbody>
+</table>
+<p class="note">Ten independent samples of size 5; each row reports only the sample mean (x̄). Values are to three decimals.</p>
+<table class="data">
+<caption>The Central Limit Theorem in Action</caption>
+<thead>
+<tr><th scope="col">Number of Samples</th><th scope="col">Mean of Means</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>26.600</td></tr>
+<tr><td>2</td><td>27.500</td></tr>
+<tr><td>3</td><td>26.867</td></tr>
+<tr><td>4</td><td>26.150</td></tr>
+<tr><td>5</td><td>26.040</td></tr>
+<tr><td>6</td><td>26.033</td></tr>
+<tr><td>7</td><td>26.600</td></tr>
+<tr><td>8</td><td>25.625</td></tr>
+<tr><td>9</td><td>25.778</td></tr>
+<tr><td>10</td><td>25.460</td></tr>
+<tr><td>20</td><td>24.730</td></tr>
+<tr><td>30</td><td>24.347</td></tr>
+<tr><td>40</td><td>24.190</td></tr>
+<tr><td>50</td><td>24.084</td></tr>
+<tr><td>60</td><td>24.210</td></tr>
+<tr><td>70</td><td>24.154</td></tr>
+<tr><td>80</td><td>24.097</td></tr>
+<tr><td>90</td><td>24.044</td></tr>
+<tr><td>100</td><td>24.000</td></tr>
+<tr><td>200</td><td>24.238</td></tr>
+<tr><td>300</td><td>24.177</td></tr>
+<tr><td>400</td><td>24.044</td></tr>
+<tr><td>500</td><td>23.989</td></tr>
+<tr><td>600</td><td>24.010</td></tr>
+<tr><td>700</td><td>23.979</td></tr>
+<tr><td>800</td><td>23.987</td></tr>
+<tr><td>900</td><td>23.998</td></tr>
+<tr><td>1,000</td><td>23.988</td></tr>
+</tbody>
+</table>
+<p class="note">Cumulative reporting: after each of the first 10 samples, then every 10 through 100, and every 100 through 1,000.</p>
+</section>
+<section class="size" aria-labelledby="size-25-h2">
+<h2 id="size-25-h2">Size 25</h2>
+<table class="data">
+<caption>A Sampling of Ten Samples</caption>
+<thead>
+<tr><th scope="col">Mean</th></tr>
+</thead>
+<tbody>
+<tr><td>24.400</td></tr>
+<tr><td>23.480</td></tr>
+<tr><td>23.960</td></tr>
+<tr><td>24.400</td></tr>
+<tr><td>23.120</td></tr>
+<tr><td>23.440</td></tr>
+<tr><td>23.840</td></tr>
+<tr><td>24.840</td></tr>
+<tr><td>25.360</td></tr>
+<tr><td>23.040</td></tr>
+</tbody>
+</table>
+<p class="note">Ten independent samples of size 25; each row reports only the sample mean (x̄). Values are to three decimals.</p>
+<table class="data">
+<caption>The Central Limit Theorem in Action</caption>
+<thead>
+<tr><th scope="col">Number of Samples</th><th scope="col">Mean of Means</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>25.440</td></tr>
+<tr><td>2</td><td>24.940</td></tr>
+<tr><td>3</td><td>23.440</td></tr>
+<tr><td>4</td><td>23.140</td></tr>
+<tr><td>5</td><td>23.512</td></tr>
+<tr><td>6</td><td>23.913</td></tr>
+<tr><td>7</td><td>24.046</td></tr>
+<tr><td>8</td><td>24.265</td></tr>
+<tr><td>9</td><td>24.267</td></tr>
+<tr><td>10</td><td>24.392</td></tr>
+<tr><td>20</td><td>24.344</td></tr>
+<tr><td>30</td><td>24.377</td></tr>
+<tr><td>40</td><td>24.365</td></tr>
+<tr><td>50</td><td>24.274</td></tr>
+<tr><td>60</td><td>24.317</td></tr>
+<tr><td>70</td><td>24.216</td></tr>
+<tr><td>80</td><td>24.204</td></tr>
+<tr><td>90</td><td>24.209</td></tr>
+<tr><td>100</td><td>24.192</td></tr>
+<tr><td>200</td><td>24.062</td></tr>
+<tr><td>300</td><td>24.098</td></tr>
+<tr><td>400</td><td>24.040</td></tr>
+<tr><td>500</td><td>24.043</td></tr>
+<tr><td>600</td><td>24.041</td></tr>
+<tr><td>700</td><td>24.015</td></tr>
+<tr><td>800</td><td>23.991</td></tr>
+<tr><td>900</td><td>24.001</td></tr>
+<tr><td>1,000</td><td>23.989</td></tr>
+</tbody>
+</table>
+<p class="note">Cumulative reporting: after each of the first 10 samples, then every 10 through 100, and every 100 through 1,000.</p>
+</section>
+<section class="size" aria-labelledby="size-100-h2">
+<h2 id="size-100-h2">Size 100</h2>
+<table class="data">
+<caption>A Sampling of Ten Samples</caption>
+<thead>
+<tr><th scope="col">Mean</th></tr>
+</thead>
+<tbody>
+<tr><td>23.190</td></tr>
+<tr><td>22.560</td></tr>
+<tr><td>24.160</td></tr>
+<tr><td>23.730</td></tr>
+<tr><td>24.300</td></tr>
+<tr><td>24.650</td></tr>
+<tr><td>22.240</td></tr>
+<tr><td>24.800</td></tr>
+<tr><td>24.100</td></tr>
+<tr><td>23.570</td></tr>
+</tbody>
+</table>
+<p class="note">Ten independent samples of size 100; each row reports only the sample mean (x̄). Values are to three decimals.</p>
+<table class="data">
+<caption>The Central Limit Theorem in Action</caption>
+<thead>
+<tr><th scope="col">Number of Samples</th><th scope="col">Mean of Means</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>23.380</td></tr>
+<tr><td>2</td><td>23.785</td></tr>
+<tr><td>3</td><td>23.837</td></tr>
+<tr><td>4</td><td>23.918</td></tr>
+<tr><td>5</td><td>23.858</td></tr>
+<tr><td>6</td><td>23.845</td></tr>
+<tr><td>7</td><td>23.910</td></tr>
+<tr><td>8</td><td>24.059</td></tr>
+<tr><td>9</td><td>24.028</td></tr>
+<tr><td>10</td><td>23.932</td></tr>
+<tr><td>20</td><td>23.871</td></tr>
+<tr><td>30</td><td>23.864</td></tr>
+<tr><td>40</td><td>23.967</td></tr>
+<tr><td>50</td><td>23.991</td></tr>
+<tr><td>60</td><td>24.051</td></tr>
+<tr><td>70</td><td>24.106</td></tr>
+<tr><td>80</td><td>24.093</td></tr>
+<tr><td>90</td><td>24.079</td></tr>
+<tr><td>100</td><td>24.069</td></tr>
+<tr><td>200</td><td>24.054</td></tr>
+<tr><td>300</td><td>24.032</td></tr>
+<tr><td>400</td><td>24.046</td></tr>
+<tr><td>500</td><td>24.025</td></tr>
+<tr><td>600</td><td>24.025</td></tr>
+<tr><td>700</td><td>24.029</td></tr>
+<tr><td>800</td><td>24.022</td></tr>
+<tr><td>900</td><td>24.009</td></tr>
+<tr><td>1,000</td><td>24.016</td></tr>
+</tbody>
+</table>
+<p class="note">Cumulative reporting: after each of the first 10 samples, then every 10 through 100, and every 100 through 1,000.</p>
+</section>
+<section class="size" aria-labelledby="size-1000-h2">
+<h2 id="size-1000-h2">Size 1000</h2>
+<table class="data">
+<caption>A Sampling of Ten Samples</caption>
+<thead>
+<tr><th scope="col">Mean</th></tr>
+</thead>
+<tbody>
+<tr><td>23.682</td></tr>
+<tr><td>23.735</td></tr>
+<tr><td>23.971</td></tr>
+<tr><td>23.936</td></tr>
+<tr><td>23.796</td></tr>
+<tr><td>23.683</td></tr>
+<tr><td>24.001</td></tr>
+<tr><td>23.728</td></tr>
+<tr><td>24.039</td></tr>
+<tr><td>23.629</td></tr>
+</tbody>
+</table>
+<p class="note">Ten independent samples of size 1,000; each row reports only the sample mean (x̄). Values are to three decimals.</p>
+<table class="data">
+<caption>The Central Limit Theorem in Action</caption>
+<thead>
+<tr><th scope="col">Number of Samples</th><th scope="col">Mean of Means</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>23.761</td></tr>
+<tr><td>2</td><td>23.901</td></tr>
+<tr><td>3</td><td>24.021</td></tr>
+<tr><td>4</td><td>24.054</td></tr>
+<tr><td>5</td><td>24.084</td></tr>
+<tr><td>6</td><td>24.027</td></tr>
+<tr><td>7</td><td>24.044</td></tr>
+<tr><td>8</td><td>24.033</td></tr>
+<tr><td>9</td><td>24.030</td></tr>
+<tr><td>10</td><td>23.995</td></tr>
+<tr><td>20</td><td>23.936</td></tr>
+<tr><td>30</td><td>23.952</td></tr>
+<tr><td>40</td><td>23.945</td></tr>
+<tr><td>50</td><td>23.963</td></tr>
+<tr><td>60</td><td>23.995</td></tr>
+<tr><td>70</td><td>23.991</td></tr>
+<tr><td>80</td><td>23.987</td></tr>
+<tr><td>90</td><td>23.994</td></tr>
+<tr><td>100</td><td>23.999</td></tr>
+<tr><td>200</td><td>24.001</td></tr>
+<tr><td>300</td><td>23.999</td></tr>
+<tr><td>400</td><td>24.004</td></tr>
+<tr><td>500</td><td>24.009</td></tr>
+<tr><td>600</td><td>24.005</td></tr>
+<tr><td>700</td><td>24.002</td></tr>
+<tr><td>800</td><td>24.003</td></tr>
+<tr><td>900</td><td>24.000</td></tr>
+<tr><td>1,000</td><td>24.001</td></tr>
+</tbody>
+</table>
+<p class="note">Cumulative reporting: after each of the first 10 samples, then every 10 through 100, and every 100 through 1,000.</p>
+</section>
+
+<section aria-labelledby="methodology-h1">
+  <h1 id="methodology-h1">Methodology for Generating Values</h1>
+  <p><strong>Population.</strong> SWLS scores are integers from 5 to 35. We simulate a truncated normal so the <em>truncated</em> population has mean μ = 24 and SD = 6. We solve for parameters (μ<sub>sim</sub>, σ<sub>sim</sub>) of an underlying normal and truncate to [5,35].</p>
+  <p><strong>Sampling.</strong> Each sample of size n is drawn independently with the same truncation and integer rounding used in the app. For each sample we compute only the mean x̄. For the cumulative table we report only the number of samples drawn and the mean of the accumulated sample means.</p>
+</section>
+
+
+</main>
+<footer>
+  <p>Generated for instructional accessibility. Headings and tables are structured for efficient screen-reader navigation.</p>
+</footer>
+</body>
+</html>
